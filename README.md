@@ -4,17 +4,9 @@ Founder of **Core Brim Tech** and a full-stack engineer in Freetown, Sierra Leon
 I build AI products end to end — frontend to Rust backend, web and native desktop —
 and I ship them.
 
-Core Brim Tech's first product, **Attestlane**, is live, and I'm building
-**CoreBrimTech OS** alongside it. Most of my public work is TypeScript and Python.
+Core Brim Tech's first product, Attestlane, is paused for now. I'm also building **CoreBrimTech OS**. Most of my public work is TypeScript and Python.
 
 ## Featured work
-
-**[Attestlane](https://attestlane.to)** — Core Brim Tech's first product, now live.
-SOC 2 readiness software for early-stage startups: assess readiness, identify gaps,
-draft policies for human review, and organize evidence. It is not an independent
-audit, a certification, or a guarantee of an audit result.
-[Source repository](https://github.com/mkk2026/attestlane).
-*Python · FastAPI · PostgreSQL · TypeScript · AI*
 
 **[CoreBrimTech OS](https://github.com/mkk2026/corebrimtech-os)** — A founder's operating
 system: market research, runway and deal tracking, goals, and an AI co-founder in one
