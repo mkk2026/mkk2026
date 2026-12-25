@@ -9,7 +9,7 @@ Core Brim Tech's first product, **Attestlane**, is live, and I'm also building *
 ## Featured work
 
 **[Attestlane](https://attestlane.to)**: Core Brim Tech's first product, now live.
-SOC 2 readiness software for early-stage startups: assess readiness, identify gaps,
+SOC 2 readiness software for early stage startups: assess readiness, identify gaps,
 draft policies for human review, and organize evidence. It is not an independent
 audit, a certification, or a guarantee of an audit result.
 *Python · FastAPI · PostgreSQL · TypeScript · AI*
